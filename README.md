@@ -2,7 +2,7 @@
 
 **Tagline:** Everyday tools. One place.
 
-A free, private, browser-based productivity and utility toolbox built to run smoothly on Android, macOS, and Windows.
+A free utility tool, private, browser-based productivity and utility toolbox built to run smoothly on Android, macOS, and Windows.
 
 ## Run Locally
 
